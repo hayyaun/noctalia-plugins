@@ -4,7 +4,7 @@ This repository is a **distribution source** for one Noctalia plugin; Dwork
 remains the authoritative source for its runtime. Do not develop a separate
 bridge or panel here.
 
-Runtime source: [hayyaun/dwork at ae63de54134800b2f3b451c4bbd79bc1992fbb7d](https://github.com/hayyaun/dwork/tree/ae63de54134800b2f3b451c4bbd79bc1992fbb7d/integrations/noctalia/dwork).
+Runtime source: [hayyaun/dwork at a861859f185482ee929dace972053291410f0ab0](https://github.com/hayyaun/dwork/tree/a861859f185482ee929dace972053291410f0ab0/integrations/noctalia/dwork).
 
 The files under `dwork/` come from
 `integrations/noctalia/dwork/` in the canonical repository. The only

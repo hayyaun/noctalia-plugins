@@ -7,9 +7,9 @@
 
 ## Dwork
 
-![Dwork’s native Noctalia panel with four synthetic workspaces](dwork/screenshots/overview.webp)
+![Dwork’s native Noctalia panel with four branded sample workspaces](dwork/screenshots/overview.webp)
 
-*Native Noctalia preview with synthetic data; workspace actions are disabled.*
+*Native Noctalia glass preview with InShopa, Ekipma, Social Puppy and Tactic brand marks and synthetic data; workspace actions are disabled.*
 
 When you work on several projects, you want to see which development
 environments are still running, how much memory their containers use, and which

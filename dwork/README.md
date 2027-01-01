@@ -6,11 +6,11 @@ what should happen next without rummaging through separate terminals.
 
 Dwork puts your registered development workspaces in a single Noctalia panel.
 
-![Native Noctalia panel showing running, partial, host-only and locked sample workspaces](screenshots/overview.webp)
+![Glass Noctalia panel with InShopa, Ekipma, Social Puppy and Tactic logos](screenshots/overview.webp)
 
-*Native Noctalia rendering of four synthetic workspaces; actions are disabled.*
+*Native Noctalia rendering with the four project brand marks; all paths, statuses and metrics are synthetic, and actions are disabled.*
 
-All screenshots below were captured from the native panel with sanitized sample
+All screenshots below were captured from the native panel with illustrative branding and sanitized sample
 projects. No private workspace data or active workloads are shown. The read-only
 preview lets you explore the layout without acting on your own workspaces.
 
@@ -38,7 +38,7 @@ registration.
 By default the scan root is `~/projects`. Enter a different directory in the
 panel or change **Workspace scan folders** in the plugin settings.
 
-![Native scan panel listing docs, lab and studio candidates with disabled Add controls](screenshots/scan.webp)
+![Native scan panel listing InShopa, Ekipma, Social Puppy and Tactic candidates with disabled Add controls](screenshots/scan.webp)
 
 *Discovery preview: sample candidates are listed without registering or starting them.*
 
@@ -55,7 +55,7 @@ does not silently apply a plan or stop unrelated registered or unregistered
 workloads. Dwork's ownership, protection, and dependency rules remain in
 charge.
 
-![Native switch panel displaying the CLI dry-run plan for the sample beacon project and its confirmation prompt](screenshots/plan.webp)
+![Native switch panel displaying the CLI dry-run plan for the sample Tactic project and its confirmation prompt](screenshots/plan.webp)
 
 *Review before applying: actual Dwork CLI dry-run output from a synthetic project,
 shown in the native preview with actions disabled.*
